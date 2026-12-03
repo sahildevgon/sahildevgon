@@ -1,6 +1,7 @@
 ## Sahil Devgon ( Apache Kafka and Apache Doris contributor )
 
 Apache Doris Community Badge
+[![An image of @sahildevgon's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/sahildevgon)](https://holopin.io/@sahildevgon)
 <!--
 **sahildevgon/sahildevgon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
